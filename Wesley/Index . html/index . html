@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Wesley Uni Store</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Wesley Online Store</h1>
+
+<div class="product">
+<h2>Shoes</h2>
+<p>Price: 20k</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="product">
+<h2>Bag</h2>
+<p>Price: 15k</p>
+<button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<h3>Cart Items: <span id="cart">0</span></h3>
+
+<script src="script.js"></script>
+
+</body>
+</html>
